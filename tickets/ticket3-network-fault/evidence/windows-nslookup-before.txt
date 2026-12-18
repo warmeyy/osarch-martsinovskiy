@@ -1,0 +1,16 @@
+$nslookup google.com
+
+DNS request timed out.
+    timeout was 2 seconds.
+Server:  UnKnown
+Address:  10.255.255.53
+
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+*** Request to UnKnown timed-out

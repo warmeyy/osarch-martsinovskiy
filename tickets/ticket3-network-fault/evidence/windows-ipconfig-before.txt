@@ -1,0 +1,28 @@
+$ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-8TPTR6K
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-96-A8-8F
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::ff97:199b:5bf0:ae02%5(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.0.2.5(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Friday, December 18, 2026 1:28:16 PM
+   Lease Expires . . . . . . . . . . : Friday, December 18, 2026 1:48:44 PM
+   Default Gateway . . . . . . . . . : 10.0.2.1
+   DHCP Server . . . . . . . . . . . : 10.0.2.2
+   DHCPv6 IAID . . . . . . . . . . . : 84410407
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-6B-F1-45-08-00-27-96-A8-8F
+   DNS Servers . . . . . . . . . . . : 10.255.255.53
+   NetBIOS over Tcpip. . . . . . . . : Enabled

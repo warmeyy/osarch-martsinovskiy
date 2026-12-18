@@ -1,0 +1,9 @@
+$netsh interface ipv4 show dnsservers
+
+Configuration for interface "Ethernet"
+    Statically Configured DNS Servers:    10.255.255.53
+    Register with which suffix:           Primary only
+
+Configuration for interface "Loopback Pseudo-Interface 1"
+    Statically Configured DNS Servers:    None
+    Register with which suffix:           Primary only

@@ -1,0 +1,10 @@
+$ping 10.255.255.53
+
+Pinging 10.255.255.53 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 10.255.255.53:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),

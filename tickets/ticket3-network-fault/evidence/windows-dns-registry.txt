@@ -1,0 +1,16 @@
+$reg query "HKLM\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces" /s /v NameServer
+
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\{bfc338c1-de4b-4ebe-8a29-6c6ef481c63e}
+    NameServer    REG_SZ    10.255.255.53
+
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\{f5d38acc-6285-4399-889a-251e40fa965c}
+    NameServer    REG_SZ
+
+End of search: 2 match(es) found.
+
+$reg query "HKLM\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces" /s /v DhcpNameServer
+
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\{bfc338c1-de4b-4ebe-8a29-6c6ef481c63e}
+    DhcpNameServer    REG_SZ    192.168.0.1
+
+End of search: 1 match(es) found.
