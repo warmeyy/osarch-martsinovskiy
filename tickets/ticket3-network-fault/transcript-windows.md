@@ -52,9 +52,4 @@ The Ethernet interface had a manually configured DNS server, `10.255.255.53`, wh
 - [x] Internet reachable by domain name
 - [x] DNS configuration persists after reboot
 
-## Notes for the final submission
 
-1. This file covers **Windows only**. The assignment brief also asks for a Linux transcript unless the instructor has explicitly changed the requirements.
-2. The assignment asks for raw command output in `evidence/`. Save the original outputs as text files; this table is a readable transcript summary and is not a substitute for raw evidence if raw files are required.
-3. The transcript records the actual sequence reported during the session. The permanent DNS setting was applied directly after diagnosis; do not describe that same command as a temporary fix.
-4. Add the partner's name and identify who performed the Windows work in the project README.
